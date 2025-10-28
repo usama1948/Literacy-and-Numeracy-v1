@@ -1,8 +1,7 @@
-import { TestSection } from './types';
 
 export const TEST_DURATION_MINUTES = 40;
 
-export const TEST_DATA: TestSection[] = [
+export const TEST_DATA = [
   {
     id: 1,
     title: 'الجزء الأول',
